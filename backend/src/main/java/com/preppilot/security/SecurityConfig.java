@@ -32,9 +32,9 @@ CorsConfigurationSource cors() {
     CorsConfiguration c = new CorsConfiguration();
 
     c.setAllowedOrigins(List.of(
-        "http://localhost:5173",
-        "https://prep-pilot-ai-7k5l.vercel.app"
-    ));
+    "http://localhost:5173",
+    "https://prep-pilot-ai-7k5l.vercel.app"
+));
 
     c.setAllowedMethods(List.of(
         "GET", "POST", "PUT", "DELETE", "OPTIONS"
