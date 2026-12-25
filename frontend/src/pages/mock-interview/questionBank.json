@@ -1,0 +1,506 @@
+[
+  {
+    "id": "MIQ001",
+    "mode": "Technical",
+    "subject": "Java",
+    "topic": "Core Java",
+    "difficulty": "Medium",
+    "question": "Explain JDK, JRE and JVM and how Java code runs.",
+    "interviewerProbe": "Discuss compiler, bytecode, class loading and execution.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ002",
+    "mode": "Technical",
+    "subject": "Java",
+    "topic": "OOP",
+    "difficulty": "Medium",
+    "question": "Explain the four pillars of OOP with practical examples.",
+    "interviewerProbe": "Give one real-world example for each pillar.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ003",
+    "mode": "Technical",
+    "subject": "Java",
+    "topic": "Collections",
+    "difficulty": "Medium",
+    "question": "When would you choose ArrayList over LinkedList?",
+    "interviewerProbe": "Compare indexed access, insertion, memory and cache locality.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ004",
+    "mode": "Technical",
+    "subject": "Java",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "question": "Differentiate checked and unchecked exceptions.",
+    "interviewerProbe": "Give examples and explain compiler enforcement.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ005",
+    "mode": "Technical",
+    "subject": "Java",
+    "topic": "Multithreading",
+    "difficulty": "Medium",
+    "question": "Differentiate Thread and Runnable.",
+    "interviewerProbe": "Explain task separation and thread pools.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ006",
+    "mode": "Technical",
+    "subject": "OOP",
+    "topic": "Principles",
+    "difficulty": "Medium",
+    "question": "Differentiate abstraction and encapsulation.",
+    "interviewerProbe": "Explain what an object exposes versus how it protects state.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ007",
+    "mode": "Technical",
+    "subject": "OOP",
+    "topic": "Polymorphism",
+    "difficulty": "Medium",
+    "question": "Differentiate method overloading and overriding.",
+    "interviewerProbe": "Compare compile-time selection and runtime dispatch.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ008",
+    "mode": "Technical",
+    "subject": "DBMS",
+    "topic": "Transactions",
+    "difficulty": "Easy",
+    "question": "Explain ACID properties using a bank transfer.",
+    "interviewerProbe": "Describe atomicity, consistency, isolation and durability.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ009",
+    "mode": "Technical",
+    "subject": "DBMS",
+    "topic": "Normalization",
+    "difficulty": "Medium",
+    "question": "Why do we normalize relational tables?",
+    "interviewerProbe": "Explain redundancy and insertion, update and deletion anomalies.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ010",
+    "mode": "Technical",
+    "subject": "DBMS",
+    "topic": "Indexing",
+    "difficulty": "Medium",
+    "question": "What is a database index and what trade-offs does it introduce?",
+    "interviewerProbe": "Discuss read speed, storage and write overhead.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ011",
+    "mode": "Technical",
+    "subject": "SQL",
+    "topic": "Joins",
+    "difficulty": "Medium",
+    "question": "Differentiate INNER JOIN and LEFT JOIN.",
+    "interviewerProbe": "Use customers and orders to explain unmatched rows.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ012",
+    "mode": "Technical",
+    "subject": "SQL",
+    "topic": "Aggregation",
+    "difficulty": "Easy",
+    "question": "Differentiate WHERE and HAVING.",
+    "interviewerProbe": "Explain row filtering and group filtering.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ013",
+    "mode": "Technical",
+    "subject": "SQL",
+    "topic": "Queries",
+    "difficulty": "Medium",
+    "question": "How would you find the second-highest distinct salary?",
+    "interviewerProbe": "Explain MAX-below-MAX and DENSE_RANK approaches.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ014",
+    "mode": "Technical",
+    "subject": "Operating Systems",
+    "topic": "Processes",
+    "difficulty": "Medium",
+    "question": "Differentiate a process and a thread.",
+    "interviewerProbe": "Compare address spaces, shared resources and execution state.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ015",
+    "mode": "Technical",
+    "subject": "Operating Systems",
+    "topic": "Deadlocks",
+    "difficulty": "Medium",
+    "question": "What are the four necessary conditions for deadlock?",
+    "interviewerProbe": "Name each condition and explain how breaking one prevents deadlock.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ016",
+    "mode": "Technical",
+    "subject": "Operating Systems",
+    "topic": "Scheduling",
+    "difficulty": "Easy",
+    "question": "How does Round Robin scheduling work?",
+    "interviewerProbe": "Explain time quantum, preemption and context-switch overhead.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ017",
+    "mode": "Technical",
+    "subject": "Computer Networks",
+    "topic": "Transport",
+    "difficulty": "Medium",
+    "question": "Compare TCP and UDP.",
+    "interviewerProbe": "Discuss reliability, ordering, connection setup and use cases.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ018",
+    "mode": "Technical",
+    "subject": "Computer Networks",
+    "topic": "Web",
+    "difficulty": "Medium",
+    "question": "What happens after entering a URL in a browser?",
+    "interviewerProbe": "Walk through DNS, transport, TLS, HTTP and rendering.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ019",
+    "mode": "Technical",
+    "subject": "Web Technologies",
+    "topic": "HTTP",
+    "difficulty": "Medium",
+    "question": "Differentiate GET and POST.",
+    "interviewerProbe": "Discuss semantics, safety, idempotency and request bodies.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ020",
+    "mode": "Technical",
+    "subject": "Spring Boot",
+    "topic": "Dependency Injection",
+    "difficulty": "Easy",
+    "question": "What is dependency injection in Spring?",
+    "interviewerProbe": "Explain IoC and constructor injection.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ021",
+    "mode": "Technical",
+    "subject": "Spring Boot",
+    "topic": "REST APIs",
+    "difficulty": "Medium",
+    "question": "What makes an API RESTful?",
+    "interviewerProbe": "Discuss resources, statelessness and HTTP semantics.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ022",
+    "mode": "Technical",
+    "subject": "DSA",
+    "topic": "Complexity",
+    "difficulty": "Medium",
+    "question": "What does Big-O notation describe?",
+    "interviewerProbe": "Compare asymptotic growth with concrete examples.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ023",
+    "mode": "Technical",
+    "subject": "Project",
+    "topic": "Project Deep Dive",
+    "difficulty": "Medium",
+    "question": "Explain a project you built from problem to deployment.",
+    "interviewerProbe": "Cover architecture, your contribution, trade-offs and challenges.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ024",
+    "mode": "HR",
+    "subject": "HR",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "question": "Tell me about yourself.",
+    "interviewerProbe": "Give a focused 60\u201390 second professional introduction.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ025",
+    "mode": "HR",
+    "subject": "HR",
+    "topic": "Motivation",
+    "difficulty": "Medium",
+    "question": "Why are you interested in this role?",
+    "interviewerProbe": "Connect role requirements with skills and evidence.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ026",
+    "mode": "HR",
+    "subject": "Behavioural",
+    "topic": "STAR",
+    "difficulty": "Medium",
+    "question": "Describe a time you handled a disagreement in a team.",
+    "interviewerProbe": "Use Situation, Task, Action and Result.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ027",
+    "mode": "HR",
+    "subject": "Behavioural",
+    "topic": "Challenges",
+    "difficulty": "Medium",
+    "question": "Tell me about a difficult problem you solved.",
+    "interviewerProbe": "Explain diagnosis, alternatives, action and outcome.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ028",
+    "mode": "HR",
+    "subject": "HR",
+    "topic": "Strengths",
+    "difficulty": "Easy",
+    "question": "What is one weakness you are actively improving?",
+    "interviewerProbe": "Give a genuine development area and concrete actions.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ029",
+    "mode": "HR",
+    "subject": "HR",
+    "topic": "Learning",
+    "difficulty": "Medium",
+    "question": "How do you approach learning an unfamiliar technology?",
+    "interviewerProbe": "Describe a repeatable learning and validation process.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ030",
+    "mode": "Technical",
+    "subject": "SQL",
+    "topic": "Window Functions",
+    "difficulty": "Medium",
+    "question": "Differentiate ROW_NUMBER, RANK and DENSE_RANK.",
+    "interviewerProbe": "Explain how ties are handled.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ031",
+    "mode": "Technical",
+    "subject": "Operating Systems",
+    "topic": "Memory",
+    "difficulty": "Medium",
+    "question": "What is virtual memory?",
+    "interviewerProbe": "Explain pages, address translation and demand paging.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ032",
+    "mode": "Technical",
+    "subject": "Computer Networks",
+    "topic": "DNS",
+    "difficulty": "Easy",
+    "question": "What is DNS and why is caching useful?",
+    "interviewerProbe": "Explain name resolution and TTL.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ033",
+    "mode": "Technical",
+    "subject": "Web Technologies",
+    "topic": "Browser Storage",
+    "difficulty": "Medium",
+    "question": "Compare localStorage and sessionStorage.",
+    "interviewerProbe": "Discuss lifetime, scope and security.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ034",
+    "mode": "Technical",
+    "subject": "Spring Boot",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "question": "Differentiate authentication and authorization.",
+    "interviewerProbe": "Explain identity verification versus permissions.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ035",
+    "mode": "Technical",
+    "subject": "DSA",
+    "topic": "Trees",
+    "difficulty": "Medium",
+    "question": "How does a binary search tree support efficient search?",
+    "interviewerProbe": "Discuss ordering and worst-case unbalanced trees.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  },
+  {
+    "id": "MIQ036",
+    "mode": "Technical",
+    "subject": "Project",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "question": "How would you secure a Spring Boot REST API?",
+    "interviewerProbe": "Discuss JWT, authorization, validation, secrets and HTTPS.",
+    "tags": [
+      "fresher",
+      "placement"
+    ],
+    "sourceNote": "Original wording; topic informed by cited interview-preparation sources."
+  }
+]

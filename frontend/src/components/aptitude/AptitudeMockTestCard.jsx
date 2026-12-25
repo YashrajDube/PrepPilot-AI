@@ -1,0 +1,2 @@
+import React from 'react';
+export default function AptitudeMockTestCard({test,attempt,onStart}){return <article className="card apt-test-card"><div><span className="apt-tag">MOCK TEST {String(test.id).padStart(2,'0')}</span><h3>{test.title}</h3><p>{test.description}</p><small>10 unique questions · 15 minutes</small>{attempt&&<p className="apt-last">Previous score: {attempt.score}/10 ({attempt.percent}%)</p>}</div><button className="primary" onClick={()=>onStart(test)}>Start test →</button></article>}

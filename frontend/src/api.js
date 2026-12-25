@@ -1,0 +1,5 @@
+import axios from 'axios';
+const api=axios.create({baseURL:'http://localhost:8080/api'});
+api.interceptors.request.use(c=>{const t=localStorage.getItem('pp_token');if(t)c.headers.Authorization=`Bearer ${t}`;return c;});
+api.interceptors.response.use(r=>r,e=>{if(e.response?.status===401){localStorage.removeItem('pp_token');localStorage.removeItem('pp_user');}return Promise.reject(e);});
+export default api;

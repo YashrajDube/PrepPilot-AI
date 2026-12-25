@@ -1,0 +1,48 @@
+.mi-page{width:100%;max-width:1500px;margin:auto;color:inherit}.mi-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0 22px}.mi-stat{display:flex;flex-direction:column;gap:7px}.mi-stat span,.mi-muted{color:#91a0b7;font-size:12px}.mi-stat strong{font:800 27px Manrope;color:#315fe8}.mi-mode-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.mi-card{padding:19px;border:1px solid #34445c;border-radius:12px;background:transparent;color:inherit}.mi-mode-card{display:flex;flex-direction:column;gap:9px;min-height:145px;text-align:left;cursor:pointer}.mi-mode-icon{width:38px;height:38px;border-radius:10px;background:#edf2ff;color:#315fe8;display:grid;place-items:center;font-weight:800}.mi-tabs{display:flex;gap:8px;border-bottom:1px solid #34445c;margin:22px 0 18px}.mi-tabs button{padding:12px 15px;border:0;background:transparent;color:#91a0b7;font-weight:700;cursor:pointer}.mi-tabs button.active{color:#315fe8;border-bottom:3px solid #315fe8}.mi-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.mi-field{display:flex;flex-direction:column;gap:7px;font-size:12px;font-weight:700}.mi-field input,.mi-field select,.mi-field textarea{width:100%;padding:12px;border:1px solid #354760;border-radius:9px;background:transparent;color:inherit;font:13px 'DM Sans';min-width:0}.mi-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.mi-primary,.mi-secondary{border:0;border-radius:9px;padding:11px 16px;background:#315fe8;color:white;font-weight:700;cursor:pointer}.mi-secondary{background:transparent;border:1px solid #354760;color:inherit}.mi-progress{height:6px;border-radius:9px;background:#e7ecf7;overflow:hidden;margin:10px 0 18px}.mi-progress span{display:block;height:100%;background:#315fe8}.mi-question{font:700 18px/1.55 Manrope;margin:12px 0}.mi-voice,.mi-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border:1px solid #354760;border-radius:10px;margin:12px 0}.mi-answer{width:100%;padding:12px;border:1px solid #354760;border-radius:9px;background:transparent;color:inherit}.mi-list{display:flex;flex-direction:column;gap:10px}.mi-report-score{font:800 42px Manrope;color:#315fe8}.mi-error{color:#d65b5b;font-size:12px}.dark .mi-mode-icon{background:#263653;color:#9bb5ff}.dark .mi-field input,.dark .mi-field select,.dark .mi-field textarea,.dark .mi-answer{border-color:#34445e;color:#e8edf7}@media(max-width:900px){.mi-mode-grid{grid-template-columns:repeat(2,1fr)}.mi-stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.mi-mode-grid,.mi-form-grid{grid-template-columns:1fr}.mi-row{align-items:flex-start;flex-direction:column}}
+
+/* ===== Mock Interview Dropdown Visibility Fix ===== */
+
+/* Dropdown field */
+.mi-field select {
+  background-color: #172942;
+  color: #f4f7ff;
+  border: 1px solid #526782;
+  cursor: pointer;
+}
+
+/* Dropdown options - dark theme */
+.mi-field select option {
+  background-color: #172942;
+  color: #f4f7ff;
+  padding: 12px;
+}
+
+/* Dropdown options - light theme */
+html:not(.dark) .mi-field select {
+  background-color: #ffffff;
+  color: #172033;
+}
+
+html:not(.dark) .mi-field select option {
+  background-color: #ffffff;
+  color: #172033;
+}
+
+/* Improve focus visibility */
+.mi-field select:focus {
+  outline: 2px solid #35a9f5;
+  outline-offset: 2px;
+}
+
+/* Improve placeholder and input visibility */
+.mi-field input,
+.mi-field textarea {
+  color: inherit;
+}
+
+/* Dark theme input visibility */
+.dark .mi-field input,
+.dark .mi-field textarea {
+  background-color: #172942;
+  color: #f4f7ff;
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+target/
+.env
+*.log
+.idea/
+.vscode/
+.DS_Store
+# PrepPilot AI local secrets
+backend/src/main/resources/application-local.properties
+backend/.env.*
+frontend/.env.*

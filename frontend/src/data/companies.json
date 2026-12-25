@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "google",
+    "name": "Google",
+    "category": "Product & Technology",
+    "industry": "Technology",
+    "focusAreas": [
+      "DSA",
+      "Algorithms",
+      "System Design",
+      "Problem Solving"
+    ],
+    "overview": "Google operates in the technology sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "microsoft",
+    "name": "Microsoft",
+    "category": "Product & Technology",
+    "industry": "Technology",
+    "focusAreas": [
+      "DSA",
+      "OOP",
+      "Operating Systems",
+      "System Design"
+    ],
+    "overview": "Microsoft operates in the technology sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon",
+    "category": "Product & Technology",
+    "industry": "E-commerce & Cloud",
+    "focusAreas": [
+      "DSA",
+      "Problem Solving",
+      "OOP",
+      "Leadership Principles"
+    ],
+    "overview": "Amazon operates in the e-commerce & cloud sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "adobe",
+    "name": "Adobe",
+    "category": "Product & Technology",
+    "industry": "Software",
+    "focusAreas": [
+      "DSA",
+      "Algorithms",
+      "OOP",
+      "Problem Solving"
+    ],
+    "overview": "Adobe operates in the software sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "oracle",
+    "name": "Oracle",
+    "category": "Product & Technology",
+    "industry": "Enterprise Software & Cloud",
+    "focusAreas": [
+      "Java",
+      "SQL",
+      "DBMS",
+      "DSA"
+    ],
+    "overview": "Oracle operates in the enterprise software & cloud sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "salesforce",
+    "name": "Salesforce",
+    "category": "Product & Technology",
+    "industry": "Cloud Software",
+    "focusAreas": [
+      "OOP",
+      "DSA",
+      "SQL",
+      "Cloud Fundamentals"
+    ],
+    "overview": "Salesforce operates in the cloud software sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "atlassian",
+    "name": "Atlassian",
+    "category": "Product & Technology",
+    "industry": "Software",
+    "focusAreas": [
+      "DSA",
+      "Problem Solving",
+      "System Design",
+      "Coding"
+    ],
+    "overview": "Atlassian operates in the software sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "cisco",
+    "name": "Cisco",
+    "category": "Product & Technology",
+    "industry": "Networking",
+    "focusAreas": [
+      "Networking",
+      "Operating Systems",
+      "DSA",
+      "C/C++"
+    ],
+    "overview": "Cisco operates in the networking sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "tcs",
+    "name": "TCS",
+    "category": "IT Services & Consulting",
+    "industry": "IT Services",
+    "focusAreas": [
+      "Aptitude",
+      "Java",
+      "SQL",
+      "Coding"
+    ],
+    "overview": "TCS operates in the it services sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "infosys",
+    "name": "Infosys",
+    "category": "IT Services & Consulting",
+    "industry": "IT Services",
+    "focusAreas": [
+      "Aptitude",
+      "Programming",
+      "DBMS",
+      "Coding"
+    ],
+    "overview": "Infosys operates in the it services sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "wipro",
+    "name": "Wipro",
+    "category": "IT Services & Consulting",
+    "industry": "IT Services",
+    "focusAreas": [
+      "Aptitude",
+      "Java",
+      "SQL",
+      "Programming"
+    ],
+    "overview": "Wipro operates in the it services sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "accenture",
+    "name": "Accenture",
+    "category": "IT Services & Consulting",
+    "industry": "IT Consulting",
+    "focusAreas": [
+      "Aptitude",
+      "Coding",
+      "SQL",
+      "Communication"
+    ],
+    "overview": "Accenture operates in the it consulting sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "cognizant",
+    "name": "Cognizant",
+    "category": "IT Services & Consulting",
+    "industry": "IT Services",
+    "focusAreas": [
+      "Java",
+      "SQL",
+      "DSA",
+      "Aptitude"
+    ],
+    "overview": "Cognizant operates in the it services sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "capgemini",
+    "name": "Capgemini",
+    "category": "IT Services & Consulting",
+    "industry": "IT Consulting",
+    "focusAreas": [
+      "Aptitude",
+      "Pseudocode",
+      "Java",
+      "Coding"
+    ],
+    "overview": "Capgemini operates in the it consulting sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "hcltech",
+    "name": "HCLTech",
+    "category": "IT Services & Consulting",
+    "industry": "IT Services",
+    "focusAreas": [
+      "Java",
+      "SQL",
+      "DSA",
+      "Technical Fundamentals"
+    ],
+    "overview": "HCLTech operates in the it services sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "tech-mahindra",
+    "name": "Tech Mahindra",
+    "category": "IT Services & Consulting",
+    "industry": "IT Services",
+    "focusAreas": [
+      "Aptitude",
+      "Programming",
+      "Networking",
+      "SQL"
+    ],
+    "overview": "Tech Mahindra operates in the it services sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "deloitte",
+    "name": "Deloitte",
+    "category": "IT Services & Consulting",
+    "industry": "Consulting",
+    "focusAreas": [
+      "Aptitude",
+      "SQL",
+      "Problem Solving",
+      "Communication"
+    ],
+    "overview": "Deloitte operates in the consulting sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "ltimindtree",
+    "name": "LTIMindtree",
+    "category": "IT Services & Consulting",
+    "industry": "IT Services",
+    "focusAreas": [
+      "Java",
+      "SQL",
+      "DSA",
+      "Cloud Fundamentals"
+    ],
+    "overview": "LTIMindtree operates in the it services sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "pubmatic",
+    "name": "PubMatic",
+    "category": "Engineering & Other Technology",
+    "industry": "Advertising Technology",
+    "focusAreas": [
+      "Java",
+      "SQL",
+      "DSA",
+      "Distributed Systems"
+    ],
+    "overview": "PubMatic operates in the advertising technology sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "baker-hughes",
+    "name": "Baker Hughes",
+    "category": "Engineering & Other Technology",
+    "industry": "Energy Technology",
+    "focusAreas": [
+      "Programming",
+      "Systems Engineering",
+      "Problem Solving",
+      "Technical Fundamentals"
+    ],
+    "overview": "Baker Hughes operates in the energy technology sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "persistent",
+    "name": "Persistent Systems",
+    "category": "Engineering & Other Technology",
+    "industry": "Software Engineering",
+    "focusAreas": [
+      "Java",
+      "DSA",
+      "SQL",
+      "OOP"
+    ],
+    "overview": "Persistent Systems operates in the software engineering sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "zensar",
+    "name": "Zensar",
+    "category": "Engineering & Other Technology",
+    "industry": "IT Services",
+    "focusAreas": [
+      "Java",
+      "SQL",
+      "Aptitude",
+      "Coding"
+    ],
+    "overview": "Zensar operates in the it services sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "siemens",
+    "name": "Siemens",
+    "category": "Engineering & Other Technology",
+    "industry": "Industrial Technology",
+    "focusAreas": [
+      "Programming",
+      "OOP",
+      "Problem Solving",
+      "Engineering Fundamentals"
+    ],
+    "overview": "Siemens operates in the industrial technology sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA",
+    "category": "Engineering & Other Technology",
+    "industry": "Semiconductors & AI",
+    "focusAreas": [
+      "DSA",
+      "C++",
+      "Computer Architecture",
+      "Parallel Computing"
+    ],
+    "overview": "NVIDIA operates in the semiconductors & ai sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "qualcomm",
+    "name": "Qualcomm",
+    "category": "Engineering & Other Technology",
+    "industry": "Semiconductors",
+    "focusAreas": [
+      "C/C++",
+      "DSA",
+      "Operating Systems",
+      "Computer Architecture"
+    ],
+    "overview": "Qualcomm operates in the semiconductors sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "de-shaw",
+    "name": "D. E. Shaw",
+    "category": "Engineering & Other Technology",
+    "industry": "Financial Technology",
+    "focusAreas": [
+      "DSA",
+      "Algorithms",
+      "Problem Solving",
+      "Programming"
+    ],
+    "overview": "D. E. Shaw operates in the financial technology sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "jpmorgan",
+    "name": "JPMorgan Chase",
+    "category": "Engineering & Other Technology",
+    "industry": "Financial Services",
+    "focusAreas": [
+      "Java",
+      "DSA",
+      "SQL",
+      "System Design"
+    ],
+    "overview": "JPMorgan Chase operates in the financial services sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "barclays",
+    "name": "Barclays",
+    "category": "Engineering & Other Technology",
+    "industry": "Financial Services",
+    "focusAreas": [
+      "Java",
+      "SQL",
+      "DSA",
+      "OOP"
+    ],
+    "overview": "Barclays operates in the financial services sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "walmart-global-tech",
+    "name": "Walmart Global Tech",
+    "category": "Engineering & Other Technology",
+    "industry": "Retail Technology",
+    "focusAreas": [
+      "DSA",
+      "Java",
+      "System Design",
+      "Problem Solving"
+    ],
+    "overview": "Walmart Global Tech operates in the retail technology sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  },
+  {
+    "id": "phonepe",
+    "name": "PhonePe",
+    "category": "Engineering & Other Technology",
+    "industry": "Fintech",
+    "focusAreas": [
+      "Java",
+      "DSA",
+      "System Design",
+      "SQL"
+    ],
+    "overview": "PhonePe operates in the fintech sector. Review its official careers page and the specific job description for current role details.",
+    "roles": [
+      "Software Engineer",
+      "Software Developer",
+      "Internship (role-dependent)"
+    ],
+    "eligibility": {
+      "note": "Varies by job role, location, campus and recruitment drive. Confirm from the official job description.",
+      "graduationBatch": "Set per drive",
+      "branches": "Set per drive",
+      "minimumCgpa": "Set per drive",
+      "backlogs": "Set per drive"
+    },
+    "selectionProcess": [
+      {
+        "name": "Online assessment",
+        "description": "May include aptitude, coding or role-specific technical questions."
+      },
+      {
+        "name": "Technical interview",
+        "description": "Programming fundamentals, problem solving and project discussion."
+      },
+      {
+        "name": "HR / managerial discussion",
+        "description": "Communication, motivation and role fit; varies by drive."
+      }
+    ],
+    "focusDisclaimer": "Suggested preparation areas, not verified or guaranteed interview topics."
+  }
+]

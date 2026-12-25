@@ -1,0 +1,241 @@
+/* Additive DSA styling. Keeps PrepPilot's existing fonts, cards, colours and shell. */
+.dsa-ui{width:100%;color:inherit}
+.dsa-overview-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 22px}
+.dsa-overview-stat{display:flex;flex-direction:column;gap:7px}
+.dsa-overview-stat span{font-size:12px;color:#8290a4}
+.dsa-overview-stat strong{font:800 27px Manrope;color:#315fe8}
+.dsa-overview-stat small{font-size:10px;color:#9ba5b5}
+.dsa-topic-toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:22px 0 16px}
+.dsa-topic-tabs{display:flex;gap:8px}
+.dsa-topic-tabs button{border:0;border-radius:9px;background:#edf2ff;color:#34445e;padding:10px 15px;font:700 12px 'DM Sans';cursor:pointer}
+.dsa-topic-tabs button.active{background:#315fe8;color:white}
+.dsa-topic-search{height:40px;min-width:220px;display:flex;align-items:center;gap:8px;padding:0 12px;border:1px solid #dfe6f0;border-radius:9px;color:#8290a4;background:white}
+.dsa-topic-search input{border:0;outline:0;width:100%;min-width:0;background:transparent;color:#182235;font:12px 'DM Sans'}
+.dsa-topic-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.dsa-topic-card{width:100%;min-height:154px;text-align:left;color:inherit;cursor:pointer;transition:.18s;display:flex;flex-direction:column}
+.dsa-topic-card:hover{transform:translateY(-2px);border-color:#b9c8e8;box-shadow:0 8px 22px #192b4912}
+.dsa-topic-card-head{display:flex;justify-content:space-between;align-items:center;color:#315fe8}
+.dsa-topic-symbol{width:36px;height:36px;border-radius:10px;background:#edf2ff;display:grid;place-items:center;font:800 13px Manrope;color:#315fe8}
+.dsa-topic-card h3{margin:12px 0 4px;font:700 14px Manrope}
+.dsa-topic-card p{margin:0 0 10px;font-size:11px;color:#8792a5}
+.dsa-topic-progress{height:6px;border-radius:10px;background:#e7ecf7;overflow:hidden;margin-top:auto}
+.dsa-topic-progress span{display:block;height:100%;border-radius:10px;background:#315fe8}
+.dsa-topic-foot{display:flex;justify-content:space-between;margin-top:7px}
+.dsa-topic-foot small{font-size:10px;color:#8792a5}.dsa-topic-foot b{font-size:10px;color:#315fe8}
+.dsa-all-topics-list{display:flex;flex-direction:column;padding:8px 18px}
+.dsa-all-topics-list button{display:flex;justify-content:space-between;padding:14px 4px;border:0;border-bottom:1px solid #edf0f5;background:transparent;color:inherit;cursor:pointer;text-align:left;font:600 12px 'DM Sans'}
+.dsa-all-topics-list button:last-child{border-bottom:0}
+.dsa-all-topics-list button span:last-child{color:#5277dc}
+.dsa-breadcrumb{display:flex;align-items:center;gap:7px;margin:0 0 15px;font-size:11px;color:#8792a5}
+.dsa-breadcrumb button{display:flex;align-items:center;gap:3px;border:0;background:transparent;color:#315fe8;font:700 11px 'DM Sans';cursor:pointer;padding:0}
+.dsa-topic-title{margin-bottom:20px}
+.dsa-question-filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin:16px 0}
+.dsa-question-filters input,.dsa-question-filters select,.dsa-question-actions select{min-width:0;border:1px solid #e0e6ef;background:transparent;color:inherit;border-radius:8px;padding:10px 11px;font:12px 'DM Sans'}
+.dsa-list-heading{display:flex;justify-content:space-between;align-items:center;margin:15px 2px 10px;font-size:12px}
+.dsa-list-heading span{color:#8792a5;font-size:11px}
+.dsa-question-list{display:flex;flex-direction:column;gap:9px}
+.dsa-question-row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 17px}
+.dsa-question-info{min-width:0}
+.dsa-question-tags{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.dsa-question-id{font-size:10px;color:#8792a5;font-weight:700}
+.dsa-question-info h3{font:700 13px Manrope;margin:7px 0 5px}
+.dsa-question-info p{font-size:10px;color:#8792a5;margin:0}
+.dsa-question-info p span{padding:0 5px}
+.dsa-question-actions{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.dsa-question-actions select{width:125px;padding:8px}
+.dsa-question-actions a,.dsa-bookmark-icon{display:grid;place-items:center;color:#315fe8;text-decoration:none}
+.dsa-bookmark-icon{color:#687891}
+.dsa-empty{padding:28px;text-align:center;color:#8792a5}
+.dsa-disclaimer{font-size:10px;color:#8792a5;margin:14px 2px}
+.dark .dsa-topic-tabs button{background:#263653;color:#dce5f6}
+.dark .dsa-topic-tabs button.active{background:#315fe8;color:white}
+.dark .dsa-topic-search{background:#172338;border-color:#34445e}
+.dark .dsa-topic-search input{color:#e8edf7}
+.dark .dsa-topic-symbol{background:#263653;color:#9bb5ff}
+.dark .dsa-topic-progress{background:#2b3a52}
+.dark .dsa-question-filters input,.dark .dsa-question-filters select,.dark .dsa-question-actions select{border-color:#34445e;color:#e8edf7}
+.dark .dsa-question-filters option,.dark .dsa-question-actions option{background:#172338;color:#e8edf7}
+.dark .dsa-all-topics-list button{border-color:#2b3a52}
+@media(max-width:1050px){.dsa-topic-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:800px){.dsa-overview-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.dsa-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.dsa-topic-toolbar{align-items:stretch;flex-direction:column}.dsa-topic-search{min-width:0}.dsa-topic-grid{grid-template-columns:1fr}.dsa-question-filters{grid-template-columns:1fr}.dsa-question-row{align-items:flex-start;flex-direction:column}.dsa-question-actions{width:100%;justify-content:flex-end}.dsa-list-heading{align-items:flex-start;gap:8px;flex-direction:column}}
+/* Simple DSA completion checkbox */
+.dsa-done-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #aabbd1;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dsa-done-toggle input {
+  width: 17px;
+  height: 17px;
+  accent-color: #22c55e;
+  cursor: pointer;
+}
+
+.dsa-done-toggle:has(input:checked) {
+  color: #22c55e;
+}
+
+.dsa-done-toggle span {
+  transition: color 0.2s ease;
+}
+
+/* Clean DSA question row */
+
+.dsa-question-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 22px;
+  margin-bottom: 12px;
+  min-width: 0;
+}
+
+.dsa-question-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.dsa-question-tags {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.dsa-question-title {
+  display: inline-block;
+  color: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+
+.dsa-question-title:hover {
+  color: #38bdf8;
+}
+
+.dsa-question-topic {
+  margin: 4px 0 0;
+  opacity: 0.7;
+  font-size: 13px;
+}
+
+.dsa-question-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+  flex-shrink: 0;
+}
+
+.dsa-done-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.dsa-done-control input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #315fe8;
+}
+
+.dsa-solve-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #38bdf8;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dsa-solve-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+  .dsa-question-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dsa-question-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+/* Premium completion button */
+
+.dsa-done-control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 10px 16px;
+  min-width: 140px;
+  border: 1px solid rgba(59, 130, 246, 0.45);
+  border-radius: 10px;
+  background: rgba(37, 99, 235, 0.12);
+  color: #93c5fd;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dsa-done-control:hover {
+  background: rgba(37, 99, 235, 0.23);
+  border-color: #3b82f6;
+  transform: translateY(-1px);
+}
+
+.dsa-done-control input {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  border: 2px solid #60a5fa;
+  border-radius: 5px;
+  background: transparent;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.dsa-done-control input:checked {
+  background: #16a34a;
+  border-color: #16a34a;
+}
+
+.dsa-done-control input:checked::after {
+  content: "✓";
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.dsa-done-control.is-done {
+  color: #4ade80;
+  background: rgba(22, 163, 74, 0.13);
+  border-color: rgba(34, 197, 94, 0.5);
+}
+
+.dsa-done-control.is-done:hover {
+  background: rgba(22, 163, 74, 0.22);
+}

@@ -1,0 +1,2 @@
+import React from 'react';
+export default function AptitudeStatCards({total,answered,tests,average}){return <div className="apt-stats">{[['Question bank',total,'Curated practice questions'],['Answered',answered,'Practice attempts'],['Mock tests',10,'Different timed tests'],['Average score',average+'%','Completed tests']].map(([a,b,c])=><div className="card apt-stat" key={a}><span>{a}</span><strong>{b}</strong><small>{c}</small></div>)}</div>}

@@ -1,0 +1,24 @@
+/* Optional styles. Import into your global stylesheet or Resume.jsx if desired.
+   Uses your existing PrepPilot card, primary, muted and page-title classes. */
+.resume-layout,.resume-result-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);gap:18px;margin-bottom:18px}
+.resume-panel,.resume-side{min-width:0}
+.resume-panel-heading{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.resume-panel-heading h3,.resume-side h3{margin:0 0 4px}
+.resume-icon{width:42px;height:42px;border-radius:12px;background:#eaf0ff;color:#315fe8;display:grid;place-items:center}
+.resume-dropzone{width:100%;min-height:170px;border:1.5px dashed #9aadd5;border-radius:12px;background:rgba(91,125,205,.045);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:inherit;cursor:pointer;padding:18px}
+.resume-dropzone svg{color:#5277dc}.resume-dropzone span,.resume-dropzone small{color:#8792a5}.resume-dropzone small{font-weight:700}
+.resume-clear{border:0;background:none;color:#c04444;display:flex;align-items:center;gap:5px;margin:8px 0;cursor:pointer}
+.resume-label{display:block;font-weight:700;font-size:13px;margin:20px 0 8px}.resume-label span{color:#8792a5;font-weight:400}
+.resume-jd{width:100%;resize:vertical;border:1px solid #dce3ef;border-radius:9px;padding:12px;font:inherit;background:transparent;color:inherit}
+.resume-analyze-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:14px}
+.resume-privacy,.resume-disclaimer{font-size:11px;color:#8792a5;line-height:1.5}
+.resume-benefit{display:flex;gap:10px;margin-top:20px}.resume-benefit>svg{color:#3a9b70;flex-shrink:0;margin-top:2px}.resume-benefit p{font-size:12px;margin:4px 0 0;line-height:1.5}
+.resume-error{display:flex;gap:8px;align-items:center;color:#bd3d3d;background:#fff1f1;padding:10px;border-radius:8px;margin-top:12px;font-size:13px}
+.resume-loading{margin:18px 0;text-align:center}.resume-spinner{width:28px;height:28px;border:3px solid #dce5f8;border-top-color:#315fe8;border-radius:50%;animation:resume-spin .8s linear infinite;margin:0 auto 12px}@keyframes resume-spin{to{transform:rotate(360deg)}}
+.resume-results{margin-top:28px}.resume-result-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}.resume-result-heading h2{margin:0}.resume-download{display:flex;align-items:center;gap:7px;padding:9px 12px;border:1px solid #dce3ef;border-radius:8px;background:transparent;color:inherit;cursor:pointer}
+.resume-score-card{display:flex;flex-direction:column;justify-content:center}.resume-score{font-size:48px;font-weight:800;color:#315fe8}.resume-score span{font-size:16px;color:#8792a5}
+.resume-summary-card p{line-height:1.65}.resume-result-grid .card{min-width:0}.resume-result-grid h3{display:flex;align-items:center;gap:8px;margin-top:0}
+.resume-chips{display:flex;flex-wrap:wrap;gap:8px}.resume-chips span{font-size:12px;padding:6px 10px;border-radius:20px;background:#edf2ff;color:#3155a5}
+.resume-list{padding-left:19px;line-height:1.7}.resume-list li{margin:5px 0}
+.dark .resume-dropzone{border-color:#526581;background:rgba(255,255,255,.025)}.dark .resume-jd{border-color:#34445d}.dark .resume-chips span{background:#24385c;color:#cbdcff}
+@media(max-width:850px){.resume-layout,.resume-result-grid{grid-template-columns:1fr}.resume-result-heading{align-items:flex-start;flex-direction:column}}

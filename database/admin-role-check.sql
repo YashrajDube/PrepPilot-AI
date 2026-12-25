@@ -1,0 +1,12 @@
+-- Inspection query only. Run against your existing schema after adapting table/column names.
+-- Do not run a guessed UPDATE against production.
+-- Confirm the configured administrator account exists:
+-- SELECT id, email FROM users WHERE LOWER(email) = LOWER('your-login-email@example.com');
+--
+-- Confirm role assignments using your actual user-role join table:
+-- SELECT u.email, r.name
+-- FROM users u
+-- JOIN user_roles ur ON ur.user_id = u.id
+-- JOIN roles r ON r.id = ur.role_id;
+--
+-- Only the configured administrator should have ROLE_ADMIN.

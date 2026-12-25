@@ -1,0 +1,54 @@
+.apt-page{width:100%;max-width:1500px;margin:auto}.apt-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:22px}.apt-stat{display:flex;flex-direction:column;gap:7px}.apt-stat span,.apt-stat small,.apt-test-card p,.apt-test-card small{color:#91a0b7;font-size:12px}.apt-stat strong{font:800 27px Manrope}.apt-tabs{display:flex;gap:8px;border-bottom:1px solid #34445c;margin:22px 0 18px}.apt-tabs button{display:flex;align-items:center;gap:8px;padding:13px 16px;border:0;border-bottom:3px solid transparent;background:transparent;color:#91a0b7;cursor:pointer;font-weight:700}.apt-tabs button.active{color:#35c5f3;border-color:#35c5f3}.apt-tools{display:grid;grid-template-columns:1fr 230px;gap:12px}.apt-tools input,.apt-tools select{padding:13px 14px;border:1px solid #354760;border-radius:10px;background:transparent;color:inherit;min-width:0}.apt-tools select option{color:#172338}.apt-count{font-size:12px;color:#91a0b7;margin:15px 2px}.apt-question{margin-bottom:0;padding:20px}.apt-qhead{display:flex;justify-content:space-between;color:#35c5f3;font-size:11px}.apt-qhead small{color:#91a0b7}.apt-question h3{font:700 16px Manrope;line-height:1.5;margin:14px 0}.apt-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.apt-option{display:flex;align-items:center;gap:10px;text-align:left;padding:12px;border:1px solid #354760;border-radius:9px;background:transparent;color:inherit;cursor:pointer}.apt-option b{display:grid;place-items:center;min-width:25px;height:25px;border-radius:7px;background:#34445c}.apt-option.selected{border-color:#28bce9;background:rgba(40,188,233,.1)}.apt-option.correct{border-color:#22c58b}.apt-option.wrong{border-color:#e66}.apt-option:disabled{cursor:default}.apt-explain{margin-top:14px;padding:12px;border-radius:9px;background:rgba(34,197,139,.1);font-size:12px}.apt-explain p{color:#91a0b7;margin-bottom:0}.apt-check{display:flex;justify-content:flex-end;padding:10px 0 18px}.apt-check button,.apt-test-card button,.apt-submit button,.apt-result button{border:0;border-radius:9px;padding:10px 16px;background:#2563eb;color:white;font-weight:700;cursor:pointer}.apt-check button:disabled{opacity:.4;cursor:not-allowed}.apt-testintro{margin:24px 0 16px}.apt-testintro h2{font:800 20px Manrope;margin:0 0 6px}.apt-testintro p{font-size:12px;color:#91a0b7}.apt-testgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.apt-test-card{display:flex;justify-content:space-between;align-items:flex-end;gap:15px}.apt-test-card h3{font:700 16px Manrope;margin:12px 0 6px}.apt-test-card small{display:block;margin-top:12px}.apt-tag{font-size:10px;font-weight:800;color:#35c5f3}.apt-last{color:#22c58b!important;font-weight:700}.apt-testbar{display:flex;align-items:center;gap:20px;margin-bottom:20px}.apt-testbar b{flex:1}.apt-testbar span{display:flex;align-items:center;gap:7px;color:#35c5f3;font-weight:800}.apt-back{border:1px solid #354760;border-radius:8px;padding:9px 12px;background:transparent;color:inherit;cursor:pointer}.apt-testnote{font-size:12px;color:#91a0b7;margin-bottom:15px}.apt-testlayout{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:16px}.apt-submit{position:sticky;top:20px;height:max-content}.apt-testnums{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:14px 0}.apt-testnums span{padding:9px 0;text-align:center;border:1px solid #354760;border-radius:7px;font-size:12px}.apt-testnums span.filled{background:#176c91;border-color:#35c5f3}.apt-submit .full{width:100%}.apt-result{text-align:center;max-width:550px;margin:45px auto;padding:35px}.apt-result h1{font:800 48px Manrope}.apt-result p{color:#91a0b7}.apt-result button{margin:8px}@media(max-width:850px){.apt-stats{grid-template-columns:repeat(2,1fr)}.apt-testgrid{grid-template-columns:1fr}.apt-testlayout{grid-template-columns:1fr}.apt-submit{position:static;order:-1}}@media(max-width:580px){.apt-tools,.apt-options{grid-template-columns:1fr}.apt-test-card{align-items:flex-start;flex-direction:column}.apt-testbar{flex-wrap:wrap}}
+.apt-result-percent{font-size:20px!important;font-weight:800;color:#35c5f3!important}
+.apt-result-summary{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:18px 0}
+.apt-result-summary span{display:flex;align-items:center;gap:6px;font-size:13px}
+.apt-result-summary svg{width:16px;height:16px}
+.apt-review-title{font:800 22px Manrope;margin:30px 0 15px}
+.apt-review-card{margin-bottom:14px}
+.apt-review-correct{color:#22c58b;font-weight:800}
+.apt-review-wrong{color:#ef7777;font-weight:800}
+.apt-review-option{cursor:default}
+.apt-review-option.correct{border-color:#22c58b;background:rgba(34,197,139,.10)}
+.apt-review-option.wrong{border-color:#e66;background:rgba(238,102,102,.10)}
+.apt-testnote{margin:12px 0 16px}
+
+/* Aptitude section card alignment */
+.apt-testgrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.apt-section-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  min-height: 170px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.apt-section-card h2 {
+  margin: 12px 0 6px;
+}
+
+.apt-section-card p {
+  margin: 0 0 16px;
+}
+
+.apt-section-card button {
+  margin-top: auto;
+  min-width: 125px;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 700px) {
+  .apt-testgrid {
+    grid-template-columns: 1fr;
+  }
+}
