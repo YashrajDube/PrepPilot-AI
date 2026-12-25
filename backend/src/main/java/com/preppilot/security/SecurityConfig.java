@@ -26,5 +26,29 @@ public class SecurityConfig {
 )
    .addFilterBefore(filter,UsernamePasswordAuthenticationFilter.class).build();
  }
- @Bean CorsConfigurationSource cors(){CorsConfiguration c=new CorsConfiguration();c.setAllowedOrigins(List.of("http://localhost:5173"));c.setAllowedMethods(List.of("GET","POST","PUT","DELETE","OPTIONS"));c.setAllowedHeaders(List.of("*"));c.setAllowCredentials(true);UrlBasedCorsConfigurationSource s=new UrlBasedCorsConfigurationSource();s.registerCorsConfiguration("/**",c);return s;}
+ 
+@Bean
+CorsConfigurationSource cors() {
+    CorsConfiguration c = new CorsConfiguration();
+
+    c.setAllowedOrigins(List.of(
+        "http://localhost:5173",
+        "https://prep-pilot-ai-7k5l.vercel.app"
+    ));
+
+    c.setAllowedMethods(List.of(
+        "GET", "POST", "PUT", "DELETE", "OPTIONS"
+    ));
+
+    c.setAllowedHeaders(List.of("*"));
+    c.setAllowCredentials(true);
+
+    UrlBasedCorsConfigurationSource s =
+        new UrlBasedCorsConfigurationSource();
+
+    s.registerCorsConfiguration("/**", c);
+
+    return s;
+}
+
 }
